@@ -184,28 +184,6 @@ const projects = [
         ]
       }
     ],
-    "images": [
-      {
-        "src": "images/docker-pawdata.png",
-        "caption": "서비스 화면: Paw-Data"
-      },
-      {
-        "src": "images/docker-architecture.png",
-        "caption": "팀 전체 아키텍처"
-      },
-      {
-        "src": "images/docker-cicd.png",
-        "caption": "CI/CD 파이프라인 설계도"
-      },
-      {
-        "src": "images/docker-actions.png",
-        "caption": "GitHub Actions 실행 화면"
-      },
-      {
-        "src": "images/docker-harbor.png",
-        "caption": "Harbor 이미지 저장소"
-      }
-    ],
     "link": ""
   },
   {
@@ -255,24 +233,6 @@ const projects = [
           "동시 사용자 2,000명 부하 테스트: Fullscan 300건 · Index 349건 성공, 캐시(Valkey)는 2,000건 모두 성공 (단건 120ms → 24ms)",
           "iptables로 DB 포트는 백엔드 서버만 접근 허용, crontab으로 매일 백업"
         ]
-      }
-    ],
-    "images": [
-      {
-        "src": "images/camp-map.png",
-        "caption": "지역별 밀집도·분포 화면"
-      },
-      {
-        "src": "images/camp-app.png",
-        "caption": "애플리케이션 설계도"
-      },
-      {
-        "src": "images/camp-infra.png",
-        "caption": "인프라 설계도"
-      },
-      {
-        "src": "images/camp-redis.png",
-        "caption": "캐시 부하 테스트 결과"
       }
     ],
     "link": ""

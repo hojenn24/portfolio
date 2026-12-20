@@ -294,6 +294,7 @@ const projects = [
   {
     "category": "CAPSTONE (팀 5명)",
     "title": "버스 끼임사고 방지 (졸업작품)",
+    "video": "videos/bus-demo.mp4",
     "role": "버스 기사 화면 UI · GPS 연동",
     "period": "2021.06.21 ~ 11.28",
     "summary": "버스 예약, 승하차 문 끼임 감지, 정류장 흡연 감지를 하나로 묶은 시스템입니다. ICT 캡스톤디자인 대상을 받았습니다.",

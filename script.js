@@ -108,6 +108,10 @@ const projects = [
       {
         "src": "images/k8s-architecture.webp",
         "caption": "전체 설계도 (팀) · 담당 영역은 모니터링(cure-mon-ns)"
+      },
+      {
+        "src": "images/k8s-monitoring.webp",
+        "caption": "담당 영역 구성도: 모니터링 (cure-mon-ns)"
       }
     ]
   },

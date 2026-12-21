@@ -144,13 +144,7 @@ const projects = [
         ]
       }
     ],
-    "link": "",
-    "images": [
-      {
-        "src": "images/aws-architecture.png",
-        "caption": "팀 설계도: 비용 최적화 EKS 구조"
-      }
-    ]
+    "link": ""
   },
   {
     "category": "CI/CD PILOT (팀 4명)",

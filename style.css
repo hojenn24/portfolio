@@ -203,3 +203,36 @@ dialog figcaption,dialog h4 small{color:#9a9a9a}
   #about .card{padding:10px 16px}
   #about .title{margin-bottom:8px}
 }
+
+/* ===== 면접관 피드백 반영 ===== */
+/* 표지: 배경을 더 눌러 글자가 먼저 읽히게 */
+.hero::before{background:linear-gradient(90deg,rgba(8,8,8,.96) 0%,rgba(8,8,8,.84) 48%,rgba(8,8,8,.45) 100%)}
+.hero{background-position:70% center}
+.hero-facts{list-style:none;margin:0 0 28px;display:grid;gap:6px}
+.hero-facts li{font-size:.95rem;color:#e5e5e5}
+.hero-facts b{display:inline-block;min-width:3.2em;margin-right:8px;color:#ffc83d;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.08em}
+@media(max-width:820px){.hero-facts li{font-size:.88rem}}
+
+/* 프로젝트 카드: 성과 한 줄 */
+.project .result{color:#ffc83d;font-weight:600;font-size:.92rem;margin:2px 0 12px}
+
+/* 기타 프로젝트(접기) */
+details.other{margin-top:22px}
+details.other>summary{cursor:pointer;list-style:none;display:inline-block;padding:10px 20px;border:1px solid #4a4a4a;border-radius:10px;color:#fff;font-weight:700}
+details.other>summary::-webkit-details-marker{display:none}
+details.other>summary::before{content:"+ ";color:#ffc83d}
+details.other[open]>summary::before{content:"− "}
+details.other>summary small{color:#9a9a9a;font-weight:400}
+details.other>summary:hover{border-color:#ffc83d;color:#ffc83d}
+details.other>.grid-2{margin-top:18px}
+
+/* 스킬: 주력/보조 */
+.chip.sub{background:rgba(255,255,255,.05);color:#a3a3a3;border-color:#3a3a3a}
+.legend{color:#9a9a9a;font-size:.85rem;margin:-6px 0 14px}
+.legend .chip{margin-right:4px}
+
+/* 교육: 이전 교육 접기 */
+details.more{margin-top:8px}
+details.more>summary{cursor:pointer;color:#ffc83d;font-size:.85rem}
+details.more>summary:hover{text-decoration:underline}
+details.more ul{margin-top:6px}

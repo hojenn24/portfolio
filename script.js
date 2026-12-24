@@ -340,8 +340,17 @@ const projects = [
 ];
 
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+// 카드 표면에 보여줄 핵심 성과 한 줄 (상세 내용에 이미 있는 것만) / 대표 프로젝트 번호
+const FEATURED = [0, 1, 2];
+const RESULTS = {
+  0: "recall@3 0.39 → 0.61 · 정산 221/222 통과 (합성 데이터 기준)",
+  1: "NAT 비용 월 약 $42 → $5 (요금표 계산) · 캐시 적중 시 처리 6단계 생략",
+  2: "HPA Scale-out 검증 · Metrics Server 오류를 로그로 추적해 해결"
+};
+
 const grid = document.getElementById("project-grid");
 const modal = document.getElementById("modal");
+const otherGrid = document.getElementById("other-grid");
 const body = document.getElementById("modal-body");
 
 const chips = tags => `<div class="chips">${tags.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>`;
@@ -355,11 +364,13 @@ projects.forEach((p, i) => {
     <div class="meta">👤 ${esc(p.role)}<br>📅 ${esc(p.period)}</div>
     <p class="desc">${esc(p.summary)}</p>
     ${chips(p.tags)}
+    ${RESULTS[i] ? `<p class="result">▸ ${esc(RESULTS[i])}</p>` : ""}
     <button class="btn" data-i="${i}">자세히 보기 →</button>`;
-  grid.appendChild(el);
+  (FEATURED.includes(i) ? grid : otherGrid).appendChild(el);
 });
 
-grid.addEventListener("click", e => {
+document.getElementById("other-count").textContent = `(${projects.length - FEATURED.length}개)`;
+[grid, otherGrid].forEach(g => g.addEventListener("click", e => {
   const b = e.target.closest("button[data-i]");
   if (!b) return;
   const p = projects[b.dataset.i];
@@ -377,7 +388,7 @@ grid.addEventListener("click", e => {
     <div style="margin-top:16px">${chips(p.tags)}</div>
     ${p.link ? `<a class="link" href="${esc(p.link)}" target="_blank" rel="noopener">GitHub / 상세 문서 →</a>` : ""}`;
   modal.showModal();
-});
+}));
 modal.addEventListener("close", () => modal.querySelectorAll("video").forEach(v => v.pause()));
 modal.addEventListener("click", e => { if (e.target === modal || e.target.closest(".close")) modal.close(); });
 

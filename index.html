@@ -34,6 +34,11 @@
         <div class="eyebrow">PORTFOLIO · AI SERVICE · CLOUD INFRA</div>
         <h1>AI 서비스 · 클라우드 인프라 개발자<br><span class="accent">유홍주</span>입니다.</h1>
         <p>AI 기능의 구현부터 배포와 운영까지,<br>서비스가 동작하는 전체 과정을 고민합니다.</p>
+        <ul class="hero-facts">
+          <li><b>주력</b> Python · FastAPI · AWS · GCP · Kubernetes</li>
+          <li><b>AI</b> RAG · Tool Calling 에이전트 · 평가</li>
+          <li><b>수상</b> DX Academy 최종 프로젝트 장려상 · ICT 캡스톤디자인 대상</li>
+        </ul>
         <div class="hero-actions">
           <a class="btn primary" href="#projects">프로젝트 보기</a>
           <a class="btn" href="https://github.com/hojenn24" target="_blank" rel="noopener">GitHub</a>
@@ -73,17 +78,22 @@
                 <li>Amazon AWS (공인) Architecting on AWS <em>[2026.06~2026.06]</em></li>
               </ul>
             </li>
+          </ul>
+          <details class="more">
+            <summary>이전 교육 보기 (2019~2021)</summary>
+            <ul>
             <li>KG IT뱅크 <em>[2021.01~2021.08]</em>
               <ul class="plain sub">
                 <li>네트워크 기초1·2 · Python Web Server · CCNP(Switch) · 디지털 포렌식 · Android · Windows Server 2012 교육</li>
               </ul>
             </li>
-            <li>코리아IT 아카데미 <em>[2019.11~2021.02]</em>
+              <li>코리아IT 아카데미 <em>[2019.11~2021.02]</em>
               <ul class="plain sub">
                 <li>Linux1·2 · 빅데이터1 · Hadoop · Spring · JAVA · 자료구조3 · C언어 · C++ · TCP/IP 소켓 교육</li>
               </ul>
             </li>
-          </ul>
+            </ul>
+          </details>
         </div>
         <div class="card">
           <h3>수상 내역</h3>
@@ -99,9 +109,9 @@
         <div class="card">
           <h3>Engineering Focus</h3>
           <ul class="plain">
-            <li>AI가 확인 없이 쓰지 못하게 하는 에이전트 설계</li>
-            <li>평가 질문으로 품질을 재고 원인을 찾아 개선</li>
-            <li>클라우드 배포 · 모니터링 · 비용 관리</li>
+            <li>사용자 확인(Human-in-the-loop)을 거쳐야 쓰기가 실행되는 에이전트 설계</li>
+            <li>평가 질문으로 품질을 정량 측정하고 원인 분석으로 개선</li>
+            <li>클라우드 배포 · 모니터링 · 비용 최적화</li>
           </ul>
         </div>
         <div class="card">
@@ -116,13 +126,14 @@
   <section id="skills" class="section alt">
     <div class="container">
       <h2 class="title" data-eyebrow="02 · SKILLS">Skill Set</h2>
+      <p class="legend"><span class="chip">노란색</span> 프로젝트에서 직접 사용한 주력 &nbsp; <span class="chip sub">회색</span> 보조 · 실습 수준</p>
       <div class="grid-3">
-        <div class="card"><h3>AI · LLM</h3><div class="chips"><span class="chip">Claude</span><span class="chip">OpenAI API</span><span class="chip">AWS Bedrock</span><span class="chip">RAG</span><span class="chip">Tool Calling</span><span class="chip">도구 호출 에이전트</span><span class="chip">가드레일</span></div></div>
-        <div class="card"><h3>Cloud</h3><div class="chips"><span class="chip">AWS EKS</span><span class="chip">Lambda</span><span class="chip">VPC</span><span class="chip">API Gateway</span><span class="chip">SAM</span><span class="chip">GCP Cloud Run</span><span class="chip">Secret Manager</span><span class="chip">Cloudflare</span></div></div>
-        <div class="card"><h3>Language &amp; DB</h3><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Linux Shell</span><span class="chip">C</span><span class="chip">PostgreSQL(pgvector)</span><span class="chip">MongoDB</span><span class="chip">MySQL</span><span class="chip">Redis</span></div></div>
-        <div class="card"><h3>Container</h3><div class="chips"><span class="chip">Docker</span><span class="chip">Docker Swarm</span><span class="chip">Kubernetes</span><span class="chip">Helm</span><span class="chip">Harbor</span></div></div>
-        <div class="card"><h3>CI/CD</h3><div class="chips"><span class="chip">GitHub Actions</span><span class="chip">Jenkins</span><span class="chip">Argo CD</span></div></div>
-        <div class="card"><h3>Monitoring &amp; Test</h3><div class="chips"><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip">Metrics Server</span><span class="chip">k6</span></div></div>
+        <div class="card"><h3>AI · LLM</h3><div class="chips"><span class="chip">Claude</span><span class="chip sub">OpenAI API</span><span class="chip">AWS Bedrock</span><span class="chip">RAG</span><span class="chip">Tool Calling</span><span class="chip sub">도구 호출 에이전트</span><span class="chip">가드레일</span></div></div>
+        <div class="card"><h3>Cloud</h3><div class="chips"><span class="chip">AWS EKS</span><span class="chip">Lambda</span><span class="chip">VPC</span><span class="chip sub">API Gateway</span><span class="chip sub">SAM</span><span class="chip">GCP Cloud Run</span><span class="chip sub">Secret Manager</span><span class="chip sub">Cloudflare</span></div></div>
+        <div class="card"><h3>Language &amp; DB</h3><div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip sub">Linux Shell</span><span class="chip sub">C</span><span class="chip">PostgreSQL(pgvector)</span><span class="chip sub">MongoDB</span><span class="chip sub">MySQL</span><span class="chip">Redis</span></div></div>
+        <div class="card"><h3>Container</h3><div class="chips"><span class="chip">Docker</span><span class="chip sub">Docker Swarm</span><span class="chip">Kubernetes</span><span class="chip sub">Helm</span><span class="chip sub">Harbor</span></div></div>
+        <div class="card"><h3>CI/CD</h3><div class="chips"><span class="chip">GitHub Actions</span><span class="chip sub">Jenkins</span><span class="chip">Argo CD</span></div></div>
+        <div class="card"><h3>Monitoring &amp; Test</h3><div class="chips"><span class="chip">Prometheus</span><span class="chip">Grafana</span><span class="chip sub">Metrics Server</span><span class="chip">k6</span></div></div>
       </div>
     </div>
   </section>
@@ -130,8 +141,12 @@
   <!-- PROJECTS -->
   <section id="projects" class="section alt">
     <div class="container">
-      <h2 class="title" data-eyebrow="03 · PROJECTS">Projects</h2>
+      <h2 class="title" data-eyebrow="03 · PROJECTS">Featured Projects</h2>
       <div class="grid-2" id="project-grid"></div>
+      <details class="other" id="other-wrap">
+        <summary>Other Projects <small id="other-count"></small></summary>
+        <div class="grid-2" id="other-grid"></div>
+      </details>
     </div>
   </section>
 

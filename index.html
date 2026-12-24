@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://cdn.jsdelivr.net">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard/dist/web/static/pretendard.css">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 
@@ -28,11 +29,14 @@
   <!-- HERO -->
   <section class="hero">
     <div class="container">
-      <h1>AI 서비스 · 클라우드 인프라 개발자<br><span class="accent">유홍주</span>입니다.</h1>
-      <p>AI 기능의 구현부터 배포와 운영까지,<br>서비스가 동작하는 전체 과정을 고민합니다.</p>
-      <div class="hero-actions">
-        <a class="btn primary" href="#projects">프로젝트 보기</a>
-        <a class="btn" href="https://github.com/hojenn24" target="_blank" rel="noopener">GitHub</a>
+      <div class="hero-text">
+        <div class="eyebrow">PORTFOLIO · AI SERVICE · CLOUD INFRA</div>
+        <h1>AI 서비스 · 클라우드 인프라 개발자<br><span class="accent">유홍주</span>입니다.</h1>
+        <p>AI 기능의 구현부터 배포와 운영까지,<br>서비스가 동작하는 전체 과정을 고민합니다.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">프로젝트 보기</a>
+          <a class="btn" href="https://github.com/hojenn24" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </div>
   </section>
@@ -40,7 +44,7 @@
   <!-- ABOUT -->
   <section id="about" class="section">
     <div class="container">
-      <h2 class="title">About Me</h2>
+      <h2 class="title" data-eyebrow="01 · PROFILE">About Me</h2>
       <p class="subtitle">Profile &amp; History</p>
 
       <div class="profile">
@@ -68,7 +72,16 @@
                 <li>Amazon AWS (공인) Architecting on AWS <em>[2026.06~2026.06]</em></li>
               </ul>
             </li>
-            <li>KG IT뱅크 네트워크·서버·보안 교육 <em>[2021.01~2021.08]</em></li>
+            <li>KG IT뱅크 <em>[2021.01~2021.08]</em>
+              <ul class="plain sub">
+                <li>네트워크 기초1·2 · Python Web Server · CCNP(Switch) · 디지털 포렌식 · Android · Windows Server 2012 교육</li>
+              </ul>
+            </li>
+            <li>코리아IT 아카데미 <em>[2019.11~2021.02]</em>
+              <ul class="plain sub">
+                <li>Linux1·2 · 빅데이터1 · Hadoop · Spring · JAVA · 자료구조3 · C언어 · C++ · TCP/IP 소켓 교육</li>
+              </ul>
+            </li>
           </ul>
         </div>
         <div class="card">
@@ -101,7 +114,7 @@
   <!-- SKILLS -->
   <section id="skills" class="section alt">
     <div class="container">
-      <h2 class="title">Skill Set</h2>
+      <h2 class="title" data-eyebrow="02 · SKILLS">Skill Set</h2>
       <div class="grid-3">
         <div class="card"><h3>AI · LLM</h3><div class="chips"><span class="chip">Claude</span><span class="chip">OpenAI API</span><span class="chip">AWS Bedrock</span><span class="chip">RAG</span><span class="chip">Tool Calling</span><span class="chip">도구 호출 에이전트</span><span class="chip">가드레일</span></div></div>
         <div class="card"><h3>Cloud</h3><div class="chips"><span class="chip">AWS EKS</span><span class="chip">Lambda</span><span class="chip">VPC</span><span class="chip">API Gateway</span><span class="chip">SAM</span><span class="chip">GCP Cloud Run</span><span class="chip">Secret Manager</span><span class="chip">Cloudflare</span></div></div>
@@ -116,7 +129,7 @@
   <!-- PROJECTS -->
   <section id="projects" class="section alt">
     <div class="container">
-      <h2 class="title">Projects</h2>
+      <h2 class="title" data-eyebrow="03 · PROJECTS">Projects</h2>
       <div class="grid-2" id="project-grid"></div>
     </div>
   </section>
@@ -142,5 +155,16 @@
 </dialog>
 
 <script src="script.js"></script>
+<script>
+(function(){
+  var els = document.querySelectorAll('#about .container, #skills .container, #projects .container, #contact .container');
+  els.forEach(function(el){ el.classList.add('reveal'); });
+  if (!('IntersectionObserver' in window)) { els.forEach(function(el){ el.classList.add('in'); }); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { threshold: 0.08, rootMargin: '0px 0px -8% 0px' });
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
 </body>
 </html>

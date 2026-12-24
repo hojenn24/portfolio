@@ -118,6 +118,7 @@ const projects = [
   {
     "category": "CLOUD PILOT (팀 3명)",
     "title": "AWS Karpenter 오토스케일링",
+    "hidden": true,
     "role": "클라우드 아키텍처 설계",
     "period": "2026.06.18 ~ 06.26",
     "summary": "Karpenter 워크샵을 실습하고, 신발 쇼핑몰 서비스를 EKS로 옮기는 구조를 설계했습니다.",
@@ -356,6 +357,7 @@ const body = document.getElementById("modal-body");
 const chips = tags => `<div class="chips">${tags.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>`;
 
 projects.forEach((p, i) => {
+  if (p.hidden) return;  // hidden: true 인 프로젝트는 화면에 표시하지 않음
   const el = document.createElement("article");
   el.className = "card project";
   el.innerHTML = `
@@ -368,7 +370,7 @@ projects.forEach((p, i) => {
     <button class="btn" data-i="${i}">자세히 보기 →</button>`;
   (FEATURED.includes(i) ? grid : otherGrid).appendChild(el);
 });
-document.getElementById("other-count").textContent = `(${projects.length - FEATURED.length}개)`;
+document.getElementById("other-count").textContent = `(${projects.filter(p => !p.hidden).length - FEATURED.length}개)`;
 
 [grid, otherGrid].forEach(g => g.addEventListener("click", e => {
   const b = e.target.closest("button[data-i]");

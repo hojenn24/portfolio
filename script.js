@@ -339,7 +339,6 @@ const projects = [
   }
 ];
 
-const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 // 카드 표면에 보여줄 핵심 성과 한 줄 (상세 내용에 이미 있는 것만) / 대표 프로젝트 번호
 const FEATURED = [0, 1, 2];
 const RESULTS = {
@@ -348,9 +347,10 @@ const RESULTS = {
   2: "HPA Scale-out 검증 · Metrics Server 오류를 로그로 추적해 해결"
 };
 
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const grid = document.getElementById("project-grid");
-const modal = document.getElementById("modal");
 const otherGrid = document.getElementById("other-grid");
+const modal = document.getElementById("modal");
 const body = document.getElementById("modal-body");
 
 const chips = tags => `<div class="chips">${tags.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>`;
@@ -363,13 +363,13 @@ projects.forEach((p, i) => {
     <h3>${esc(p.title)}</h3>
     <div class="meta">👤 ${esc(p.role)}<br>📅 ${esc(p.period)}</div>
     <p class="desc">${esc(p.summary)}</p>
-    ${chips(p.tags)}
     ${RESULTS[i] ? `<p class="result">▸ ${esc(RESULTS[i])}</p>` : ""}
+    ${chips(p.tags)}
     <button class="btn" data-i="${i}">자세히 보기 →</button>`;
   (FEATURED.includes(i) ? grid : otherGrid).appendChild(el);
 });
-
 document.getElementById("other-count").textContent = `(${projects.length - FEATURED.length}개)`;
+
 [grid, otherGrid].forEach(g => g.addEventListener("click", e => {
   const b = e.target.closest("button[data-i]");
   if (!b) return;

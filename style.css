@@ -236,3 +236,17 @@ details.more{margin-top:8px}
 details.more>summary{cursor:pointer;color:#ffc83d;font-size:.85rem}
 details.more>summary:hover{text-decoration:underline}
 details.more ul{margin-top:6px}
+
+/* ===== 마지막 섹션: 헤드라인형 ===== */
+#contact{text-align:left}
+#contact .c-eyebrow{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;letter-spacing:.2em;color:#ffc83d;margin:0 0 14px}
+#contact .c-head{font-size:clamp(2rem,4.6vw,3.6rem);line-height:1.2;color:#fff;margin:0 0 44px;font-weight:800;letter-spacing:-.02em}
+#contact .c-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #333;border-bottom:1px solid #333}
+#contact .c-cell{padding:26px 0}
+#contact .c-cell+.c-cell{border-left:1px solid #333;padding-left:32px}
+#contact .c-label{display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.72rem;letter-spacing:.2em;color:#ffc83d;margin-bottom:10px}
+#contact .c-cell a{color:#fff;font-size:1.5rem;font-weight:700}
+#contact .c-cell a:hover{color:#ffc83d;text-decoration:underline;text-decoration-color:#ffc83d;text-decoration-thickness:3px}
+footer{text-align:right}
+footer a{color:#8a8a8a}footer a:hover{color:#ffc83d}
+@media(max-width:820px){#contact .c-grid{grid-template-columns:1fr}#contact .c-cell+.c-cell{border-left:0;border-top:1px solid #333;padding-left:0}#contact .c-cell a{font-size:1.2rem}}
